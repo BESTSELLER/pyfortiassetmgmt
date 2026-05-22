@@ -1,11 +1,5 @@
 version: 2
 updates:
-  - package-ecosystem: "docker"
-    directory: "/"
-    schedule:
-      interval: "monthly"
-    reviewers:
-      - "BESTSELLER/network"
   - package-ecosystem: "github-actions"
     directory: "/"
     schedule:
@@ -13,7 +7,7 @@ updates:
     reviewers:
       - "BESTSELLER/network"
   - package-ecosystem: "pip"
-    directory: "/plugin"
+    directory: "/"
     schedule:
       interval: "monthly"
     reviewers:
