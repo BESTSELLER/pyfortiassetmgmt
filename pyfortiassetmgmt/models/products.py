@@ -98,22 +98,22 @@ class Products(FortiAssetMgmt):
 
         # Optional fields
         if contractNumber:
-            data['contractNumber'] = contractNumber
+            data["registrationUnits"][0]["contractNumber"] = contractNumber
 
         if folderId:
-            data['folderId'] = folderId
+            data["registrationUnits"][0]["folderId"] = folderId
 
         if description:
-            data['description'] = description
+            data["registrationUnits"][0]["description"] = description
 
         if assetGroupIds:
-            data['assetGroupIds'] = assetGroupIds
+            data["registrationUnits"][0]["assetGroupIds"] = assetGroupIds
 
         if replacedSerialNumber:
-            data['replacedSerialNumber'] = replacedSerialNumber
+            data["registrationUnits"][0]["replacedSerialNumber"] = replacedSerialNumber
 
         if additionalInfo:
-            data['additionalInfo'] = additionalInfo
+            data["registrationUnits"][0]["additionalInfo"] = additionalInfo
 
         return self.post(endpoint="/products/register", data=data)
     
